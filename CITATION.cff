@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the article and this software."
+type: software
+title: "Lean 4 formalization of “Entropic time in Lorentzian geometry”"
+version: 1.0.0
+date-released: 2026-12-28
+license: Apache-2.0
+repository-code: "https://github.com/b-vignali/entropic-time-lean"
+url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000145&version=1"
+keywords:
+  - Lean 4
+  - formal verification
+  - causal sets
+  - time functions
+  - Lorentzian geometry
+authors:
+  - family-names: Vignali
+    given-names: Benoit
+    orcid: "https://orcid.org/0009-0007-3541-4077"
+    affiliation: "Independent researcher, France"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Entropic time in Lorentzian geometry: regularity and discontinuities"
+  year: 2026
+  month: 12
+  doi: 10.5281/zenodo.25544632
+  url: "https://doi.org/10.5281/zenodo.25544632"
+  publisher:
+    name: Zenodo
+  authors:
+    - family-names: Vignali
+      given-names: Benoit
+      orcid: "https://orcid.org/0009-0007-3541-4077"
+      affiliation: "Independent researcher, France"
