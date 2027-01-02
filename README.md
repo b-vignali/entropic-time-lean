@@ -1,5 +1,7 @@
 # Entropic time in Lorentzian geometry: regularity and discontinuities
 
+[**Paper on Zenodo**](https://doi.org/10.5281/zenodo.25576833) · [Lean coverage](#lean-and-the-article) · [Check the proofs](#build-and-verification) · [How to cite](CITATION.cff)
+
 This Lean 4 project proves fourteen theorems of B. Vignali, *Entropic time in Lorentzian geometry: regularity and discontinuities* (2026), [doi:10.5281/zenodo.25544632](https://doi.org/10.5281/zenodo.25544632). The statements follow version 2 of the article; the theorem numbers are the same in version 1. The theorems are proved on flat space-times; the article also treats curved ones. All the differences are listed in [Lean and the article](#lean-and-the-article).
 
 ## The object
